@@ -1,0 +1,19 @@
+{
+  "name": "@repo/tsconfig",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "files": [
+    "base.json",
+    "react.json",
+    "vue.json",
+    "next.json",
+    "nest.json",
+    "node.json",
+    "vite-node.json"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

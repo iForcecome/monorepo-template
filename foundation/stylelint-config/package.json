@@ -1,0 +1,48 @@
+{
+  "name": "@repo/stylelint-config",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "stub": "unbuild --stub",
+    "build": "unbuild"
+  },
+  "main": "./dist/index.mjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs"
+    },
+    "./tailwind": {
+      "types": "./dist/tailwind.d.ts",
+      "import": "./dist/tailwind.mjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "stylelint": "^16.0.0"
+  },
+  "dependencies": {
+    "stylelint-config-standard": "^38.0.0",
+    "stylelint-config-recess-order": "^6.1.0",
+    "stylelint-prettier": "^5.0.3"
+  },
+  "optionalDependencies": {
+    "postcss-html": "^1.8.0",
+    "stylelint-config-recommended-vue": "^1.6.1"
+  },
+  "devDependencies": {
+    "@repo/tsconfig": "workspace:*",
+    "stylelint": "^16.21.0",
+    "typescript": "^5.9.2",
+    "unbuild": "^3.6.1"
+  }
+}
